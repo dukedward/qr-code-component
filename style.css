@@ -1,3 +1,10 @@
+:root {
+  --main-bg-color: #d5e1ef;
+  --card-bg-color: #ffffff;
+  --large-text-color: #1F314F;
+  --small-text-color: #68778D;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -5,7 +12,7 @@
 }
 
 body {
-  background-color: #d5e1ef;
+  background-color: var(--main-bg-color);
   height: 100vh;
   width: 100%;
 }
@@ -19,9 +26,9 @@ body {
 }
 
 .card {
-    background-color: #fff;
-    max-width: 320px;
-    height: 499px;
+    background-color: var(--card-bg-color);
+    max-width: 320px; /* 20rem */
+    height: 499px; /* 31.25rem */
     width: 100%;
     border-radius: 15px;
     display: flex;
@@ -31,9 +38,9 @@ body {
 }
 
 .card-img {
-    width: 288px;
+    width: 288px; /* 18rem */
     aspect-ratio: 1/1;
-    border-radius: 15px;
+    border-radius: 15px; /* 1rem */ 
 }
 
 .info-wrapper {
@@ -44,14 +51,14 @@ body {
 }
 
 .top-info {
-    color: #1F314F;
+    color: var(--large-text-color);
     font-weight: 900;
     text-align: center;
     margin-bottom: 10px;
 }
 
 .bottom-info {
-    color: #68778D;
+    color: var(--small-text-color);
     font-weight: 400;
     font-size: 15px;
     text-align: center;
